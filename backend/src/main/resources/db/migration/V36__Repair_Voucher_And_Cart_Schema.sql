@@ -1,0 +1,1 @@
+-- Obsoleted by V35, all voucher columns and cart relations are already established.

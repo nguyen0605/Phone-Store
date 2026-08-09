@@ -1,0 +1,145 @@
+@import "./variables.css";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: var(--font-family);
+    background-color: var(--secondary-bg-color);
+    color: var(--text-color);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--transition-speed);
+  }
+
+  a:hover {
+    color: var(--primary-color);
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  ul,
+  ol {
+    list-style: none;
+  }
+}
+
+/* Ant Design Global Customizations */
+.ant-btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.ant-btn-primary:hover {
+  background-color: #d81b60 !important;
+  border-color: #d81b60 !important;
+}
+
+.ant-input:focus,
+.ant-input-focused {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 2px rgba(233, 30, 99, 0.1) !important;
+}
+
+.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.ant-rate {
+  color: #ffc107 !important;
+}
+
+/*
+ * Back-office pages combine native controls and Ant Design controls.  Keep one
+ * Vietnamese-friendly system font and avoid synthetic 800/900 weights, which
+ * render jaggedly on Windows when the requested font file is unavailable.
+ */
+.admin-shell,
+.admin-shell button,
+.admin-shell input,
+.admin-shell select,
+.admin-shell textarea,
+.admin-shell .ant-btn,
+.admin-shell .ant-input,
+.admin-shell .ant-select,
+.admin-shell .ant-table,
+.admin-shell .ant-drawer,
+.admin-shell .ant-modal {
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system,
+    BlinkMacSystemFont, Arial, sans-serif !important;
+  font-synthesis: none;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+.admin-shell button:not(.ant-btn-icon-only),
+.admin-shell .ant-btn:not(.ant-btn-icon-only) {
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* Ant Design renders Drawer content in a portal outside .admin-shell. */
+.audit-log-drawer,
+.audit-log-drawer .ant-drawer-content,
+.audit-log-drawer .ant-drawer-body,
+.audit-log-drawer button {
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system,
+    BlinkMacSystemFont, Arial, sans-serif !important;
+  font-synthesis: none;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+.audit-log-drawer .font-black {
+  font-weight: 700 !important;
+}
+
+.audit-log-drawer .font-bold,
+.audit-log-drawer .font-semibold {
+  font-weight: 600 !important;
+}
+
+.audit-log-drawer pre,
+.audit-log-drawer .font-mono {
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace !important;
+  font-weight: 400 !important;
+  letter-spacing: 0;
+}
+
+/* The employee form Modal is also rendered in an Ant Design portal. */
+.admin-staff-modal,
+.admin-staff-modal .ant-modal-content,
+.admin-staff-modal .ant-modal-header,
+.admin-staff-modal .ant-modal-body,
+.admin-staff-modal button,
+.admin-staff-modal input,
+.admin-staff-modal .ant-select,
+.admin-staff-table,
+.admin-staff-table .ant-table,
+.admin-staff-table .ant-pagination {
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system,
+    BlinkMacSystemFont, Arial, sans-serif !important;
+  font-synthesis: none;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+.admin-staff-modal .ant-modal-title,
+.admin-staff-modal .ant-form-item-label > label,
+.admin-staff-table th {
+  font-weight: 600 !important;
+}
